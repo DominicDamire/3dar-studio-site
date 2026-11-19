@@ -2,7 +2,7 @@
 
 > **Public demo repository.** The repository root is the built static site served by GitHub Pages. **Source code is private; available on request** (zalyatovdamiredominic@gmail.com). Contact details on the contact page are placeholders; the site content is a pitch demo, not the studio's live site.
 
-**Live demo:** <https://dominicdamire.github.io/3dar-studio-site-demo/>
+**Live demo:** <https://dominicdamire.github.io/3dar-studio-site/>
 
 Multi-page website for a 3D architecture-visualisation studio: scroll-driven video hero, a drifting wall of 55 renders, a project library and a film gallery. The text is in Russian. Pitched to a local business (not taken up).
 
